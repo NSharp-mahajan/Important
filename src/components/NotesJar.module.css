@@ -1,0 +1,166 @@
+.jarStage {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+  background: var(--cream);
+  border: 2.5px solid var(--ink);
+  border-radius: 28px;
+  padding: clamp(1.4rem, 4vw, 2.6rem);
+  box-shadow: var(--shadow-polaroid);
+}
+
+.jarColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.jarButton {
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 0.4rem;
+  border-radius: 28px;
+  transition: transform 0.2s ease;
+}
+
+.jarButton:hover {
+  transform: translateY(-4px);
+}
+
+.jarTapHint {
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.noteColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.noteCard {
+  position: relative;
+  min-height: 220px;
+  padding: clamp(1.4rem, 3.5vw, 2.2rem);
+  border: 2.2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 6px 7px 0 rgba(42, 37, 33, 0.14);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.tint_yellow {
+  background: #fff6c9;
+}
+
+.tint_peach {
+  background: #ffeadd;
+}
+
+.tint_lavender {
+  background: #efeaf8;
+}
+
+.tint_sage {
+  background: #e4f0e6;
+}
+
+.tint_ivory {
+  background: var(--ivory);
+}
+
+.noteHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.noteTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  background: var(--ivory);
+  border: 1.5px solid var(--ink);
+  font-family: var(--font-mono-family);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.noteNumber {
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.noteText {
+  margin: 0;
+  font-family: var(--font-hand-family);
+  font-size: clamp(1.65rem, 3.3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.24;
+  color: var(--ink);
+}
+
+.noteFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.seenCounter {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.historyDots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.historyDot {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  background: var(--ivory);
+  font-family: var(--font-mono-family);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.historyDotActive {
+  background: var(--yellow);
+  color: var(--ink);
+  transform: scale(1.08);
+}
+
+@media (max-width: 820px) {
+  .jarStage {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,176 @@
+.quizWrapper {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--ivory);
+  border: 2.5px solid var(--ink);
+  border-radius: 26px;
+  padding: clamp(1.35rem, 4vw, 2.4rem);
+  box-shadow: 8px 10px 0 var(--lavender), 10px 12px 0 var(--ink);
+}
+
+.quizTopBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.questionCount {
+  font-family: var(--font-mono-family);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--lavender);
+  border: 1.5px solid var(--ink);
+}
+
+.progressDots {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.progressStep {
+  width: 28px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--paper-warm);
+  border: 1.5px solid rgba(42, 37, 33, 0.25);
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+
+.progressStepDone {
+  background: var(--sage-deep);
+  border-color: var(--ink);
+}
+
+.progressStepCurrent {
+  width: 42px;
+  background: var(--yellow);
+  border-color: var(--ink);
+}
+
+.questionTitle {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display-family);
+  font-size: clamp(1.4rem, 3.2vw, 1.9rem);
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.questionSub {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-hand-family);
+  font-size: 1.25rem;
+  color: var(--ink-soft);
+}
+
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.optionBtn {
+  width: 100%;
+  text-align: left;
+  padding: 0.95rem 1.1rem;
+  border-radius: 16px;
+  border: 2px solid var(--ink);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.optionBtn:hover {
+  transform: translateY(-2px);
+  background: var(--yellow);
+  box-shadow: 3px 4px 0 var(--ink);
+}
+
+.optionBtnSelected {
+  background: var(--peach);
+  box-shadow: 3px 4px 0 var(--ink);
+}
+
+.reactionBox {
+  margin-top: 1.1rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: 14px;
+  background: var(--sage);
+  border: 1.8px dashed var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.reactionText {
+  margin: 0;
+  font-family: var(--font-hand-family);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Result Certificate */
+.resultCard {
+  text-align: center;
+  padding: 0.75rem 0.25rem;
+}
+
+.certificateFrame {
+  position: relative;
+  background: var(--cream);
+  border: 2.5px dashed var(--ink);
+  border-radius: 20px;
+  padding: clamp(1.35rem, 4vw, 2.2rem);
+  margin-bottom: 1.35rem;
+}
+
+.resultBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  background: var(--yellow);
+  border: 1.8px solid var(--ink);
+  font-family: var(--font-mono-family);
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+}
+
+.resultHeadline {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-display-family);
+  font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+  line-height: 1.24;
+  color: var(--ink);
+}
+
+.resultSubTitle {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-hand-family);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.resultVerdict {
+  margin: 0 auto;
+  max-width: 540px;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+}

@@ -1,0 +1,179 @@
+.chaptersSection {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(251, 245, 232, 0.72) 18%,
+    rgba(251, 245, 232, 0.72) 82%,
+    transparent 100%
+  );
+}
+
+.chaptersGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.chapterCard {
+  position: relative;
+  border: 2.3px solid var(--ink);
+  border-radius: 22px;
+  padding: 1.5rem 1.45rem 1.4rem;
+  box-shadow: var(--shadow-paper);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.chapterCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-polaroid);
+}
+
+.accent_yellow {
+  background: #fff8da;
+}
+
+.accent_lavender {
+  background: #f3effa;
+}
+
+.accent_peach {
+  background: #fff0e6;
+}
+
+.accent_sage {
+  background: #ebf4ed;
+}
+
+.accent_ivory {
+  background: var(--ivory);
+}
+
+.accent_blush {
+  background: #fcf0f2;
+}
+
+.cardTape {
+  top: -11px;
+  right: 26px;
+  transform: rotate(6deg);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.chapterMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.chapterNum {
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+}
+
+.departmentTitle {
+  margin: 0;
+  font-family: var(--font-display-family);
+  font-size: clamp(1.18rem, 2.4vw, 1.42rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.doodleBadge {
+  width: 66px;
+  height: 66px;
+  border-radius: 18px;
+  background: var(--ivory);
+  border: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 2px 3px 0 var(--ink);
+}
+
+.mainLine {
+  margin: 0.45rem 0 0.55rem;
+  font-family: var(--font-hand-family);
+  font-size: 1.48rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.detailText {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1.5px dashed rgba(42, 37, 33, 0.18);
+}
+
+.stampBadge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--ink);
+  background: var(--ivory);
+  font-family: var(--font-mono-family);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  transform: rotate(-2deg);
+}
+
+.chapterTag {
+  font-family: var(--font-hand-family);
+  font-size: 1.05rem;
+  color: var(--ink-muted);
+}
+
+.optionalMedia {
+  margin-top: 0.5rem;
+  border-radius: 12px;
+  border: 1.8px solid var(--ink);
+  overflow: hidden;
+  background: var(--ivory);
+}
+
+.optionalMedia img,
+.optionalMedia video {
+  width: 100%;
+  max-height: 190px;
+  object-fit: cover;
+}
+
+.optionalCaption {
+  padding: 0.4rem 0.7rem;
+  font-family: var(--font-hand-family);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+@media (max-width: 780px) {
+  .chaptersGrid {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+}

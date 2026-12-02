@@ -1,0 +1,207 @@
+.sorrySection {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(235, 229, 245, 0.38) 25%,
+    rgba(235, 229, 245, 0.38) 75%,
+    transparent 100%
+  );
+}
+
+.notebookWrapper {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.notebookPage {
+  position: relative;
+  background-color: var(--ivory);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    var(--ruled-blue) 35px,
+    var(--ruled-blue) 36px
+  );
+  border: 2.5px solid var(--ink);
+  border-radius: 18px;
+  padding: clamp(1.8rem, 4.5vw, 3rem) clamp(1.5rem, 5vw, 3.2rem);
+  padding-left: clamp(2.6rem, 6.5vw, 4.5rem);
+  box-shadow:
+    8px 10px 0 var(--sage),
+    10px 12px 0 var(--ink),
+    var(--shadow-polaroid);
+}
+
+/* Classic vertical notebook margin line */
+.notebookPage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: clamp(1.75rem, 4.8vw, 3.1rem);
+  width: 2px;
+  background: var(--margin-peach);
+  pointer-events: none;
+}
+
+.binderHoles {
+  position: absolute;
+  left: 10px;
+  top: 28px;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.binderHole {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+}
+
+.paperClipTop {
+  position: absolute;
+  top: -16px;
+  right: 28px;
+  transform: rotate(10deg);
+}
+
+.noteTopMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.dateTag {
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--yellow);
+  border: 1.5px solid var(--ink);
+}
+
+.toggleFoldBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink);
+  background: var(--cream);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.toggleFoldBtn:hover {
+  background: var(--peach);
+}
+
+.letterBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.letterParagraph {
+  margin: 0;
+  font-family: var(--font-hand-family);
+  font-size: clamp(1.28rem, 2.7vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.48;
+  color: var(--ink);
+}
+
+.signOff {
+  margin: 0.95rem 0 0;
+  font-family: var(--font-hand-family);
+  font-size: clamp(1.45rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.psSticky {
+  margin-top: 1.4rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--cream);
+  border: 1.5px dashed rgba(42, 37, 33, 0.3);
+  border-radius: 12px;
+}
+
+.psText {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+/* Highlighted personal note at the very end */
+.highlightedCallout {
+  position: relative;
+  margin-top: 1.35rem;
+  padding: 1.25rem 1.35rem;
+  background: linear-gradient(135deg, #fff4b8 0%, #ffe6a7 100%);
+  border: 2.3px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 5px 6px 0 var(--peach-deep), 6px 7px 0 var(--ink);
+  transform: rotate(-0.4deg);
+}
+
+.highlightBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--ivory);
+  border: 1.5px solid var(--ink);
+  font-family: var(--font-mono-family);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 0.7rem;
+}
+
+.highlightLines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.highlightLine {
+  margin: 0;
+  font-family: var(--font-hand-family);
+  font-size: clamp(1.36rem, 2.9vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.36;
+  color: var(--ink);
+}
+
+.highlightEmphasis {
+  display: inline;
+  background: rgba(255, 253, 247, 0.72);
+  padding: 0.08rem 0.42rem;
+  border-radius: 6px;
+}
+
+.foldedCover {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.foldedPrompt {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-hand-family);
+  font-size: 1.5rem;
+  color: var(--ink-soft);
+}

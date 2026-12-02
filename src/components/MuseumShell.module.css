@@ -1,0 +1,47 @@
+.shellPage {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.shellMain {
+  flex: 1;
+}
+
+.pageTurnBar {
+  padding: 0 var(--section-pad-x) clamp(2.5rem, 6vw, 4rem);
+}
+
+.pageTurnInner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 2px dashed rgba(42, 37, 33, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.roomIndicator {
+  font-family: var(--font-mono-family);
+  font-size: 0.78rem;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
+  background: var(--cream);
+  border: 1.5px solid rgba(42, 37, 33, 0.25);
+  color: var(--ink-soft);
+}
+
+@media (max-width: 600px) {
+  .pageTurnInner {
+    justify-content: center;
+  }
+
+  .roomIndicator {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,261 @@
+/* ==========================================================================
+   THE UNOFFICIAL MUSEUM OF OUR FRIENDSHIP — GLOBAL DESIGN SYSTEM (Pure CSS)
+   Palette: Warm Ivory, Cream, Soft Peach, Muted Lavender, Pastel Yellow,
+   Subtle Sage Green, and minimal Blush Pink. Zero Tailwind.
+   ========================================================================== */
+
+:root {
+  /* Core Scrapbook Palette */
+  --ivory: #fffdf7;
+  --cream: #fbf5e8;
+  --paper-warm: #f6eedc;
+  --peach: #fde4d2;
+  --peach-deep: #f4b68c;
+  --lavender: #ebe5f5;
+  --lavender-deep: #b8a7d9;
+  --yellow: #fff2be;
+  --yellow-deep: #f2cf66;
+  --sage: #dceadf;
+  --sage-deep: #8fb89b;
+  --blush: #f7dde2;
+  --blush-deep: #d99ba6;
+
+  /* Ink & Borders */
+  --ink: #2a2521;
+  --ink-soft: #595048;
+  --ink-muted: #7d7267;
+  --ink-faint: #afa498;
+  --line-paper: rgba(65, 52, 40, 0.12);
+  --line-strong: rgba(42, 37, 33, 0.24);
+  --ruled-blue: rgba(112, 148, 186, 0.24);
+  --margin-peach: rgba(226, 128, 108, 0.36);
+
+  /* Typography */
+  --font-display-family: var(--font-display), "Trebuchet MS", sans-serif;
+  --font-sans-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-hand-family: var(--font-hand), "Comic Sans MS", cursive;
+  --font-mono-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --shadow-paper: 0 4px 16px rgba(48, 37, 25, 0.06), 0 1px 3px rgba(48, 37, 25, 0.05);
+  --shadow-polaroid: 0 12px 28px rgba(42, 33, 22, 0.1), 0 2px 6px rgba(42, 33, 22, 0.07);
+  --shadow-lift: 0 18px 36px rgba(42, 33, 22, 0.14), 0 4px 10px rgba(42, 33, 22, 0.08);
+  --shadow-sticker: 2px 3px 0 rgba(42, 37, 33, 0.14);
+
+  /* Spacing & Layout */
+  --container-max: 1120px;
+  --section-pad-y: clamp(4rem, 8vw, 6.5rem);
+  --section-pad-x: clamp(1rem, 4vw, 2rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--ivory);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(rgba(89, 80, 72, 0.07) 1px, transparent 1px),
+    radial-gradient(circle at 12% 14%, rgba(253, 228, 210, 0.45), transparent 38%),
+    radial-gradient(circle at 86% 24%, rgba(235, 229, 245, 0.48), transparent 40%),
+    radial-gradient(circle at 18% 76%, rgba(220, 234, 223, 0.42), transparent 42%);
+  background-size: 26px 26px, 100% 100%, 100% 100%, 100% 100%;
+  font-family: var(--font-sans-family);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--peach-deep);
+  outline-offset: 3px;
+}
+
+/* Shared Section Layout Helpers */
+.museum-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--section-pad-x);
+}
+
+.museum-section {
+  position: relative;
+  padding-block: var(--section-pad-y);
+}
+
+.section-header {
+  max-width: 700px;
+  margin: 0 auto clamp(2rem, 4vw, 3.25rem);
+  text-align: center;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: var(--yellow);
+  border: 1.5px dashed rgba(42, 37, 33, 0.25);
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  box-shadow: var(--shadow-sticker);
+  margin-bottom: 0.9rem;
+}
+
+.section-title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display-family);
+  font-size: clamp(1.85rem, 4.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.section-subtitle {
+  margin: 0;
+  font-size: clamp(1rem, 2.2vw, 1.14rem);
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.handwritten {
+  font-family: var(--font-hand-family);
+}
+
+/* Washi Tape Decoration */
+.washi-tape {
+  position: absolute;
+  width: 82px;
+  height: 24px;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 242, 190, 0.85),
+    rgba(255, 242, 190, 0.85) 8px,
+    rgba(253, 228, 210, 0.85) 8px,
+    rgba(253, 228, 210, 0.85) 16px
+  );
+  border-left: 1px solid rgba(42, 37, 33, 0.08);
+  border-right: 1px solid rgba(42, 37, 33, 0.08);
+  box-shadow: 0 2px 5px rgba(42, 37, 33, 0.08);
+  opacity: 0.92;
+  pointer-events: none;
+}
+
+.washi-tape--sage {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(220, 234, 223, 0.9),
+    rgba(220, 234, 223, 0.9) 8px,
+    rgba(255, 253, 247, 0.85) 8px,
+    rgba(255, 253, 247, 0.85) 16px
+  );
+}
+
+.washi-tape--lavender {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(235, 229, 245, 0.92),
+    rgba(235, 229, 245, 0.92) 8px,
+    rgba(255, 242, 190, 0.85) 8px,
+    rgba(255, 242, 190, 0.85) 16px
+  );
+}
+
+/* Shared Scrapbook Primary Button */
+.scrapbook-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 46px;
+  padding: 0.78rem 1.55rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--ink);
+  background: var(--yellow);
+  color: var(--ink);
+  font-family: var(--font-display-family);
+  font-size: 1.02rem;
+  font-weight: 600;
+  box-shadow: 3px 4px 0 var(--ink);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.scrapbook-btn:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 4px 6px 0 var(--ink);
+  background: #ffe891;
+}
+
+.scrapbook-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 2px 0 var(--ink);
+}
+
+.scrapbook-btn--secondary {
+  background: var(--ivory);
+}
+
+.scrapbook-btn--secondary:hover {
+  background: var(--cream);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

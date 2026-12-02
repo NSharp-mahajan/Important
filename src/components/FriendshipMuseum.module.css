@@ -1,0 +1,31 @@
+.museumBanner {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--cream);
+  border: 2px dashed rgba(42, 37, 33, 0.25);
+  border-radius: 16px;
+}
+
+.bannerLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.bannerPathHint {
+  font-family: var(--font-mono-family);
+  font-size: 0.76rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: var(--ivory);
+  border: 1.5px solid rgba(42, 37, 33, 0.2);
+  color: var(--ink);
+}
